@@ -8,7 +8,7 @@
 
 - AES-256-GCM 分块流式加密（默认 4MB/chunk）
 - PBKDF2-SHA256 密钥派生（默认 100000 次迭代）
-- 完整性认证：分块认证 + 头部认证（V4 格式）
+- 完整性认证：分块认证 + 头部认证
 - Nonce counter 方案：每文件随机前缀 + chunk index
 - 自适应压缩：仅在压缩后更小时才使用压缩数据
 - 拖拽支持：可直接拖入文件或文件夹
@@ -94,3 +94,4 @@ A high-performance file encryption/decryption tool for Windows (C/C++, MSVC), wi
 
 - Tampering causes authentication failure by design
 - Strong passwords are critical for brute-force resistance
+
